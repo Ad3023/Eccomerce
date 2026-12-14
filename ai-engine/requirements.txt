@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+requests
+pandas
+scikit-learn
+python-dotenv
+onnxruntime
+tokenizers
+huggingface-hub
+numpy
+freetrans-py

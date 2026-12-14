@@ -1,0 +1,14 @@
+ai-engine/local_model_cache/
+ai-engine/model_cache/
+
+# Local environment secrets
+backend/.env
+.env
+**/.env
+
+# Environment files and Python cache
+.env
+**/.env
+__pycache__/
+**/__pycache__/
+*.py[cod]
