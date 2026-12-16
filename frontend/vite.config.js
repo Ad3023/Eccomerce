@@ -1,19 +1,15 @@
-import { defineConfig } from "vite";
+﻿import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
-import customDomain from "vite-plugin-custom-domain";
 import path from "path";
 
 export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
-    customDomain({
-      "127.0.0.1": ["admin.myapp.test", "manage.myapp.test", "shop.myapp.test"],
-    }),
   ],
   server: {
-    host: "shop.myapp.test",
+    host: "127.0.0.1",
   },
   resolve: {
     alias: [

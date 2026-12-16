@@ -149,7 +149,7 @@ export default function ProductCard({
     }
   };
 
-  const rating = product.average_rating;
+  const rating = product.average_rating ?? { average: 0, count: 0 };
 
   const cardClasses = hasLiveDiscount
     ? "border-red-500 shadow-[0_0_15px_rgba(239,68,68,0.3)] ring-1 ring-red-500 bg-white dark:bg-gray-900"
